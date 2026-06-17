@@ -1,0 +1,27 @@
+{
+  "name": "FUGA Campus Navigator",
+  "short_name": "FUGA NAV",
+  "description": "Federal University Gashua Offline Campus Navigation System",
+  "start_url": "./index.html?homescreen=1",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eef4fb",
+  "theme_color": "#004080",
+  "lang": "en",
+  "categories": ["education", "navigation"],
+  "icons": [
+    {
+      "src": "images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
